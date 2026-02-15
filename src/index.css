@@ -1,0 +1,31 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background: #0d0d0d;
+  overflow-x: hidden;
+  cursor: none;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Hide scrollbar everywhere */
+::-webkit-scrollbar { display: none; }
+* { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes blink-caret {
+  0%, 100% { opacity: 0.3; }
+  50%       { opacity: 0.9; }
+}
+
+@keyframes scroll-hint {
+  0%   { transform: translateY(0);   opacity: 0.4; }
+  50%  { transform: translateY(8px); opacity: 0.9; }
+  100% { transform: translateY(0);   opacity: 0.4; }
+}
